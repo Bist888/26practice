@@ -1,0 +1,38 @@
+2026-01-29 15:57:06 - INFO - Script started
+2026-01-29 15:57:06 - INFO - Source argument: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 15:57:06 - INFO - Backup directory: C:\Users\Usver\Desktop\Ghfrnb\backups
+2026-01-29 15:57:06 - INFO - Log directory: C:\Users\Usver\Desktop\Ghfrnb\logs
+2026-01-29 15:57:06 - INFO - === Backup start ===
+2026-01-29 15:57:06 - INFO - Source directory: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 15:57:06 - ERROR - Source directory does not exist or is not a directory: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 15:57:06 - INFO - === Backup finished with errors ===
+2026-01-29 15:57:06 - INFO - Script finished with errors
+2026-01-29 15:57:23 - INFO - Script started
+2026-01-29 15:57:23 - INFO - Source argument: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 15:57:23 - INFO - Backup directory: C:\Users\Usver\Desktop\Ghfrnb\backups
+2026-01-29 15:57:23 - INFO - Log directory: C:\Users\Usver\Desktop\Ghfrnb\logs
+2026-01-29 15:57:23 - INFO - === Backup start ===
+2026-01-29 15:57:23 - INFO - Source directory: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 15:57:23 - ERROR - Source directory does not exist or is not a directory: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 15:57:23 - INFO - === Backup finished with errors ===
+2026-01-29 15:57:23 - INFO - Script finished with errors
+2026-01-29 16:00:32 - INFO - Script started
+2026-01-29 16:00:32 - INFO - Source argument: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 16:00:32 - INFO - Backup directory: C:\Users\Usver\Desktop\Ghfrnb\backups
+2026-01-29 16:00:32 - INFO - Log directory: C:\Users\Usver\Desktop\Ghfrnb\logs
+2026-01-29 16:00:32 - INFO - === Backup start ===
+2026-01-29 16:00:32 - INFO - Source directory: C:\Users\Usver\Desktop\TEST_FOLDER
+2026-01-29 16:00:32 - INFO - Creating archive: C:\Users\Usver\Desktop\Ghfrnb\backups\backup_TEST_FOLDER_20260129_160032.zip
+2026-01-29 16:00:32 - INFO - Backup created successfully: C:\Users\Usver\Desktop\Ghfrnb\backups\backup_TEST_FOLDER_20260129_160032.zip
+2026-01-29 16:00:32 - INFO - === Backup finished successfully ===
+2026-01-29 16:00:32 - INFO - Script finished successfully
+2026-01-29 19:37:15 - INFO - Script started
+2026-01-29 19:37:15 - INFO - Source argument: C:\Users\Usver\Desktop\TEST_BACKUP
+2026-01-29 19:37:15 - INFO - Backup directory: C:\Users\Usver\Desktop\Ghfrnb\backups
+2026-01-29 19:37:15 - INFO - Log directory: C:\Users\Usver\Desktop\Ghfrnb\logs
+2026-01-29 19:37:15 - INFO - === Backup start ===
+2026-01-29 19:37:15 - INFO - Source directory: C:\Users\Usver\Desktop\TEST_BACKUP
+2026-01-29 19:37:15 - INFO - Creating archive: C:\Users\Usver\Desktop\Ghfrnb\backups\backup_TEST_BACKUP_20260129_193715.zip
+2026-01-29 19:37:15 - INFO - Backup created successfully: C:\Users\Usver\Desktop\Ghfrnb\backups\backup_TEST_BACKUP_20260129_193715.zip
+2026-01-29 19:37:15 - INFO - === Backup finished successfully ===
+2026-01-29 19:37:15 - INFO - Script finished successfully
